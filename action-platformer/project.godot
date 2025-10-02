@@ -13,3 +13,18 @@ config_version=5
 config/name="Action Platformer"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+UnlockableContent="*res://addons/unlockable_content/unlockable_content.gd"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/scene_reference/plugin.cfg", "res://addons/unlockable_content/plugin.cfg")
+
+[file_customization]
+
+folder_colors={
+"res://addons/": "gray",
+"res://autoloads/": "purple"
+}
